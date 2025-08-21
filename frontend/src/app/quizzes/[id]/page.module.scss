@@ -1,0 +1,79 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.wrap {
+	max-width: 900px;
+	margin: 24px auto;
+	padding: 0 16px;
+}
+.headerRow {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 16px;
+}
+.title {
+	font-size: 22px;
+	font-weight: 700;
+}
+.back {
+	color: $textDim;
+}
+
+.list {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+.item {
+	@include card;
+}
+
+.qhead {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 8px;
+	flex-wrap: wrap;
+}
+.qindex {
+	color: $textDim;
+}
+.qtext {
+	font-weight: 600;
+}
+.badge {
+	padding: 2px 8px;
+	border: 1px solid $border;
+	border-radius: 999px;
+	color: $textDim;
+	font-size: 12px;
+}
+
+.inline {
+	color: $textDim;
+}
+.options {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	margin-left: 6px;
+}
+.option {
+	position: relative;
+	padding-left: 14px;
+}
+.option::before {
+	content: '•';
+	position: absolute;
+	left: 0;
+	top: 0;
+	color: $textDim;
+}
+
+.state {
+	max-width: 700px;
+	margin: 32px auto;
+	padding: 0 16px;
+}

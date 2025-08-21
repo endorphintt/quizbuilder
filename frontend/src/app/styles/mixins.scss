@@ -1,0 +1,21 @@
+@use './variables' as *;
+
+@mixin card {
+	background: $surface;
+	border: 1px solid $border;
+	border-radius: $radius;
+	padding: $space;
+}
+
+@mixin button {
+	border: 1px solid $border;
+	border-radius: $radius;
+	padding: 8px 14px;
+	background: #1a2130;
+	color: $text;
+	cursor: pointer;
+
+	&:hover {
+		background: #20283a;
+	}
+}

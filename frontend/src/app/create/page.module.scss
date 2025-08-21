@@ -1,0 +1,137 @@
+@use '../styles/variables' as *;
+@use '../styles/mixins' as *;
+
+.wrap {
+	max-width: 900px;
+	margin: 24px auto;
+	padding: 0 16px;
+}
+.title {
+	font-size: 22px;
+	font-weight: 700;
+	margin-bottom: 12px;
+}
+
+.block {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	margin-bottom: 12px;
+}
+.blockRow {
+	display: grid;
+	grid-template-columns: 160px 1fr;
+	gap: 12px;
+	align-items: center;
+	margin-bottom: 12px;
+}
+@media (max-width: 640px) {
+	.blockRow {
+		grid-template-columns: 1fr;
+	}
+}
+
+.label {
+	color: $textDim;
+	font-size: 14px;
+}
+.input,
+.select {
+	padding: 10px 12px;
+	border: 1px solid $border;
+	border-radius: $radius;
+	background: $surface;
+	color: $text;
+	width: 100%;
+}
+
+.actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	margin: 12px 0;
+}
+.muted {
+	color: $textDim;
+	font-size: 14px;
+}
+
+.btn {
+	@include button;
+}
+.btnAccent {
+	@include button;
+	background: $accent;
+	color: #0b1220;
+	font-weight: 600;
+	border-color: transparent;
+}
+.btnSmall {
+	@include button;
+	padding: 6px 10px;
+}
+
+.list {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+.card {
+	@include card;
+}
+
+.qHead {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 8px;
+}
+.qTitle {
+	font-weight: 600;
+}
+.delete {
+	@include button;
+	background: #2a2a2a;
+	padding: 6px 10px;
+}
+.deleteSm {
+	@include button;
+	background: #2a2a2a;
+	padding: 6px 10px;
+}
+
+.options {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+.optionRow {
+	display: grid;
+	grid-template-columns: 1fr auto auto;
+	gap: 10px;
+	align-items: center;
+}
+@media (max-width: 640px) {
+	.optionRow {
+		grid-template-columns: 1fr;
+	}
+}
+.check {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	color: $textDim;
+}
+
+.footer {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-top: 8px;
+	flex-wrap: wrap;
+}
+.err {
+	color: #ff6b6b;
+}
